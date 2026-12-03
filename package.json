@@ -1,0 +1,30 @@
+{
+  "name": "smart-hospital-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "groq-sdk": "^1.6.0",
+    "jsonwebtoken": "^9.0.2",
+    "msnodesqlv8": "^5.3.0",
+    "mssql": "^10.0.4",
+    "nodemailer": "^6.9.14",
+    "odbc": "^2.6.0",
+    "resend": "^6.28.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}
